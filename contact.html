@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>Contact</title>
+</head>
+<body>
+    <div class="contact-page">
+        <div class="container text-white">
+            <main id="main-content">                              
+                <nav class="text-end">
+                    <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+                        <i class="bi bi-three-dots"></i>
+                    </a>
+                      
+                    <div class="offcanvas offcanvas-start bg-dark text-white" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+                        <div class="offcanvas-header">
+                          <h5 class="offcanvas-title" id="offcanvasExampleLabel">Menu</h5>
+                          <button type="button" class="btn-close bg-info" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                          <div>
+                                <ul class="nav flex-column text-start">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" aria-current="page" href="index.html">Profile</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="about.html">About</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="contact.html">Contact</a>
+                                    </li>
+                                </ul>
+                          </div>
+                        </div>
+                    </div>
+                </nav>
+
+                <header class="text-center ">
+                    <h1 class="fw-bold">CONTACT ME</h1>
+                    <P>Got any question or an enquiry to make? I am here to help.
+                        <br>Get on board with me in less than 5minutes.
+                    </P>
+                </header>
+    
+                <main>
+                    <div class="row ms-3">
+                        <section class="col-8">
+                            <form action="" id="myForm" class="was-validate">
+                                <section class="row mb-3 mt-3 name">
+                                    <div class="col"> 
+                                        <label for="sname" class="form-label fw-bold" data-testid="test-contact-name">Surname:</label>
+                                        <input type="text" class="form-control" id="sname" placeholder="Enter Surname" name="sname" aria-describedby="snameError" required>
+                                        <span id="snameError" class="invalid-feedback"> Please fill in this field.</span>
+                                    </div>
+                                    <div class="col"> 
+                                        <label for="fname" class="form-label fw-bold" data-testid="test-contact-name">Firstname:</label>
+                                        <input type="text" class="form-control" id="fname" placeholder="Enter Firstname" name="fname" aria-describedby="fnameError" required>
+                                        <span id="fnameError" class="invalid-feedback"> Please fill in this field.</span>
+                                    </div>
+                                </section>
+                                <section class="mb-3">
+                                    <label for="email fw-bold" data-testid="test-contact-email">Email:</label>
+                                    <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" aria-describedby="emailError" required>
+                                    <span id="emailError" class="invalid-feedback"> Please fill in this field.</span>
+                                </section>
+                                <section class="mb-3">
+                                    <label for="pnumber" class="form-label fw-bold" data-testid="test-contact-pnumber">Phone Number:</label>
+                                    <input type="Phone-number" class="form-control" id="pnumber" pattern="^\+?\d{8,15}$" placeholder="Enter valid phone number" name="pnumber" aria-describedby="pnumberError" required>
+                                    <span id="pnumberError" class="invalid-feedback"> Please fill in this field.</span>
+                                </section>
+                                <section class="mb-3">
+                                    <label for="subject" class="form-label fw-bold" data-testid="test-contact-subject">Subject:</label>
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject" name="subject" required>
+                                </section>
+                                <section class="mb-3">
+                                    <label for="message" class="form-label fw-bold" data-testid="test-contact-message">Message:</label>
+                                    <textarea class="form-control" rows="5" id="comment" placeholder="Leave a message" name="text" minlength="10" aria-describedby="messageError" required></textarea>
+                                    <span id="messageError" class="invalid-feedback"> Please fill in this field.</span>
+                                </section>
+                                <section class="mb-3">
+                                    <button type="submit" class="btn btn-info fw-bold" data-testid="test-contact-submit">Send Message</button>
+                                </section>
+                            </form>
+                        </section>
+            
+                        <section class="col-4">
+                            <section class="mb-4">
+                                <head>
+                                    <h3>Chat with me</h3>
+                                    <article class="mb-3">Let's speak via live chat.</article>
+                                </head>
+                                <div>
+                                    <div class="mb-1"><i class="bi bi-whatsapp"></i><span><a href="">Start a live chat</a></span></div>
+                                    <div class="mb-1"><i class="bi bi-send"></i><span><a href="">Shoot an email</a></span></div>
+                                    <div class="mb-1"><i class="fa-brands fa-x-twitter"></i><span><a href="">Message me on X</a></span></div>
+                                </div>
+                            </section>
+                            <section class="mb-4">
+                                <head>
+                                    <h3>Call me</h3>
+                                    <article class="mb-3">Call me Mon-Fri from 8am to 6pm.</article>   
+                                </head>
+                                <address>
+                                    <i class="bi bi-telephone-outbound"></i><span><a href="">+234-8141810824</a></span>
+                                </address>
+                            </section>
+                            <section>
+                                <head>
+                                    <h3>Visit us</h3>
+                                    <article class="mb-3">Learn more by visiting my website</article>   
+                                </head>
+                                <address>
+                                    <i class="bi bi-globe"></i><span><a href="">www.abaish.com.ng</a></span>
+                                </address>
+                            </section>
+                        </section>
+                    </div>
+                </main>
+            </main>
+
+            <aside id="successMessage" class="success text-white" style="display: none;" data-testid="test-contact-success">
+                <h2>Submitted Successfully🎉🎉🎉</h2>
+                <p>Thank you for contacting us.</p>
+            </aside>
+        </div>
+    </div>
+
+    <script src="success.js"></script>
+    <script src="bootstrap.bundle.js"></script>
+</html>

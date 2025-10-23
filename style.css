@@ -1,0 +1,471 @@
+
+@media(max-width:1200px){
+
+    .username{
+        padding-top: 1rem !important;
+        margin-left: 0rem !important;
+        flex: none !important;
+    }
+
+    .profile-page img{
+        height: 100% !important;
+        width: 100% !important;
+    }
+
+    .profile-page .container,.contact-page .container, .about-page .container{
+        background-color: rgba(0, 0, 0, 0.3) !important;
+        padding-bottom: 20rem !important;
+        min-height: 100% !important;
+        margin-top: 0rem !important;
+    }
+
+    body{
+        margin-top: 0rem !important;
+    }
+
+    .username .active span{
+        font-size: 12px !important;
+    }
+
+    .bio{
+        margin-top: 1rem !important;     
+      }
+
+    .Dislikes .row .col{
+        flex: 1 1 50% !important;
+        padding: 1rem;
+    }
+
+    .circle-icon{
+        left: 10rem !important;
+    }
+
+    .Hobbies .content ul {
+        font-size: 11px !important;
+      }
+
+      .Dislikes span{
+        font-size: 12px !important;
+  }
+
+  .contact-page .row{
+    margin-left: 0rem !important;
+  }
+
+  .contact-page .name > *{
+     padding-left: 0rem !important;
+  }
+
+  .contact-page .col-8{
+    flex: none;
+    width: 100%;
+    margin: 0rem !important;
+    padding: 0rem !important;
+
+  }
+
+  .contact-page .col-4 section{
+    margin-top: 2rem !important;
+  }
+
+  .contact-page .col-4 article{
+    margin-top: -0.5rem !important;
+  }
+
+  .contact-page .col-4{
+    flex: none;
+    width: 100%;
+    padding: 0rem !important;
+    margin-top: 0rem !important;
+  }
+
+  #main-content header p{
+    font-size: 12px !important;
+  }
+
+  .head .contact-me{
+    width: 30% !important;
+    background-color: #3edcff !important;
+    color: #fff;
+  }
+
+  .hexagon{
+      background-color: #00bcd4;
+      color: #fff;
+      margin-left: 3rem !important;
+  }
+
+  .about-head > *{
+      width: 50% !important;
+      padding: 0rem !important;
+      margin: 0rem !important;
+  }
+
+  .about-head .col, .skill .col{
+      flex: none !important;
+  }
+
+  .skill{
+    padding: 0rem !important;
+  }
+
+  .skill h5{
+    padding: 0rem !important;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .more{
+    margin-top: 2rem;
+    padding: 0rem !important;
+    margin-right: 0rem !important;
+  }
+
+  .more .col-6{
+    flex: none;
+    width: 100%;
+  }
+
+  .project{ 
+    margin-bottom: 20rem !important;
+  }
+}    
+
+
+nav .btn{
+  width: 4%;
+  border: none;
+  background: none;
+  color: #00bcd4;
+  margin-top: -1rem;
+}
+
+nav .btn:hover{
+  background: none !important;
+  color: #00bcd4 !important;
+}
+
+nav a i{
+    font-size: 1.5rem;
+}
+
+.nav-link{
+  text-decoration: none;
+  color: white !important;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif !important;
+    background-color: #fff;
+    color: #fff;
+    position: relative;
+    background: transparent;
+}
+
+body::after{
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;          
+    height: 100%;         
+    background: #fff url("body.jpg") top right no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+
+.profile-page .container, .contact-page .container, .about-page .container{
+    background-color: rgba(0, 0, 0, 0.7) !important;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px auto
+}    
+
+h6,h5,.about-head{
+    font-family: initial;
+}
+
+.head {
+    display: inline-block;
+  }
+
+.circle-icon {
+    position: absolute;
+    top: 23px;
+    right: 8rem;   
+    width: 40px;
+    height: 40px;
+    color:  #3edcff;
+    border-radius: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-left: 10rem;
+  } 
+
+.section-title h2::after {
+    content: "";
+    width: 120px;
+    height: 1px;
+    display: inline-block;
+    background: #3edcff;
+    margin: 4px 10px;
+  }
+
+.username{
+    padding-top: 11rem;
+    margin-left: -3rem;
+}
+
+.btn{
+    width: 100%;
+    padding: 1rem 1rem 1rem 0rem !important;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #3edcff !important;
+    color: #fff;
+  } 
+
+.flip-right {
+    transform: scaleX(-1);
+    display: inline-block;
+  }
+
+  .bio{
+    margin-top: -8rem;     
+  }
+
+  .social .icon-box {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    transition: ease-in-out 0.3s;
+    margin-bottom:3rem; 
+    text-decoration: none;
+    color: #3edcff;
+  }
+  
+  .social .icon-box i {
+    font-size: 25px;
+    padding-right: 10px;
+    line-height: 1;
+  }
+  
+  .social .icon-box h3 {
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    font-size: 16px;
+    color: #fff;
+  }
+  
+  .social .icon-box:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+  
+  .Hobbies .content ul {
+    list-style: none;
+    padding: 0;
+    font-size: 16px;
+    color: #fff;
+  }
+  
+  .Hobbies .content ul li {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .Hobbies .content ul strong {
+    margin-right: 15px;
+  }
+  
+  .Hobbies .content ul i {
+    font-size: 20px;
+    margin-right: 5px;
+    color: #3edcff;
+    line-height: 0;
+  }
+
+  .Dislikes i{
+        color: #3edcff;
+        font-size: 20px;
+  }
+
+  .Dislikes span{
+        font-size: 16px;
+  }
+
+
+  /* CONTACT PAGE */
+
+  .contact-page input:focus,.contact-page textarea:focus {
+    outline: none; 
+    border-color: #3edcff; 
+    box-shadow: 0 0 5px #00bcd4; 
+  }
+
+  #successMessage{
+    text-align: center;
+    margin-top: 2%;
+    padding: 1%;
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: bold;
+  }
+
+  .contact-page .col-4{
+    padding: 1.5rem 4rem;
+  }
+  
+.contact-page .col-4 i{
+  margin-right: 0.5rem;
+  color: #3edcff;
+}
+
+.contact-page .col-4 a {
+  color: white;
+}
+ 
+.contact-page .col-4 article{
+  margin-top: -0.5rem;
+}
+
+#main-content header p{
+  font-size: 12.5px !important;
+  font-weight:700;
+}
+
+
+/* About Page */
+
+.about-page .name{
+   font-size: 4.5rem;
+   font-family: lora;
+   font-weight: 400;
+}
+
+.about-page .head{
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #fff url("code.jpg") top right no-repeat;
+    background-size: cover;
+    padding-right: 1rem;
+    padding-left: 0.5rem;
+    color: #fff;
+}
+
+.head .contact-me{
+  width: 10%;
+  background-color: #fff;
+  margin-top: -2rem;
+  border-color: #00bcd4;
+}
+
+.feature{
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    padding: 20px;
+}
+
+.hexagon {
+  width: 100px;
+  height: 85px;
+  background: white;
+  clip-path: polygon(
+      25% 0%,   /* top-left inward */
+      75% 0%,   /* top-right inward */
+      100% 50%, /* right-middle */
+      75% 100%, /* bottom-right inward */
+      25% 100%, /* bottom-left inward */
+      0% 50%    /* left-middle */
+    );
+  color: #00bcd4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-family: Arial, sans-serif;
+  margin-bottom: 0.6rem;
+  margin-left: 6.5rem;
+}
+
+.hexagon:hover{
+  background-color: #00bcd4;
+  color: #fff;
+}
+
+.hexagon i{
+    font-size: 2.5rem;
+}
+
+.about-head{
+  text-align: center;
+}
+
+.progress{
+  height: 1.5rem !important;
+  border-radius: 0% !important;
+}
+
+.skill, .skill h5{
+  padding: 1.5rem;
+}
+
+.skill .contact-me{
+  width: 30%;
+  background-color: #fff;
+  margin-top: -1rem;
+  border-color: #00bcd4;
+  margin-bottom: 1.5rem;
+}
+
+.more{
+  padding: 3rem;
+  margin-right: -2rem;
+}
+
+.more .icon-box {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  transition: ease-in-out 0.3s;
+  margin-bottom:3rem; 
+  text-decoration: none;
+  color: #3edcff;
+}
+
+.more .icon-box i {
+  font-size: 25px;
+  padding-right: 10px;
+  line-height: 1;
+}
+
+.more .icon-box h3 {
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  font-size: 16px;
+  color: #fff;
+}
+
+.more .icon-box:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+
+
+
+
+
+
